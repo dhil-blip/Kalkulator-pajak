@@ -1,0 +1,9 @@
+[project]
+name = "kalkulator-pajak"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["flet==1.1.4"]
+
+[tool.flet]
+org = "id.ac.uinsalatiga"
+product = "Kalkulator Pajak"
